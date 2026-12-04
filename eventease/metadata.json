@@ -1,0 +1,6 @@
+{
+  "name": "EventEase",
+  "description": "EventEase — Full-stack MERN Event Management and Booking System with role-based dashboards for Admins, Organizers, and Participants.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
